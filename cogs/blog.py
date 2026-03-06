@@ -2,7 +2,7 @@ import discord
 from discord.ext import commands, tasks
 import os
 import feedparser
-
+#
 class BlogCog(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
